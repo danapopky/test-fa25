@@ -1,0 +1,20 @@
+---
+title: "test test test"
+author: "Dana Popky"
+date: "2025-08-27"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## R Markdown
+
+testing to see if I can make a doc here and have it saved on git hub
+
+```{r cars}
+#summary(cars)
+```
+
+
